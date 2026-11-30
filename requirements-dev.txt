@@ -1,6 +1,6 @@
 # Herramientas de desarrollo / build / auditoría
 build
-nuitka==4.3.5
+nuitka==4.4
 bandit
 pip-audit
 pytest
