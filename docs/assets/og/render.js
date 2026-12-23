@@ -4,7 +4,7 @@
 const path = require('path');
 const { firefox } = require('playwright');
 const W = 1200, H = 627;
-const pages = ['og-tuxsign'];
+const pages = ['og-tuxsign', 'og-tuxsign-en'];
 (async () => {
   const browser = await firefox.launch();
   const page = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
